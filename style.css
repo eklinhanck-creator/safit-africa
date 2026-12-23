@@ -138,6 +138,7 @@ p { margin: 0 0 1em; }
 
 /* Organisateur */
 .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; margin: 2.4rem 0; text-align: center; }
+.facts--5 { grid-template-columns: repeat(5, 1fr); }
 .facts b { display: block; font: 800 clamp(2rem, 4.4vw, 3rem) var(--f-head); color: var(--blue); }
 .facts span { color: var(--muted); font-weight: 600; }
 .org-logo { width: 220px; height: auto; }
@@ -186,7 +187,7 @@ p { margin: 0 0 1em; }
   .promoter__in, .mag, .contact { grid-template-columns: 1fr; }
   .promoter__in { gap: 1.6rem; }
   .promoter img { max-width: 260px; }
-  .stats__grid, .facts { grid-template-columns: repeat(2, 1fr); }
+  .stats__grid, .facts, .facts--5 { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 720px) {
   .nav__toggle { display: block; }
